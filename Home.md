@@ -13,6 +13,6 @@ Training in [the CSC training calendar](https://csc.fi/en/training-calendar/port
 
 # Practicalities
 
-- We will aiim to have breaks every 45 minutes 
+- We will aim to have breaks every 45 minutes 
 - Lunch break is every day 12:00 to 13:00
    - Dining place somewhere in the building
