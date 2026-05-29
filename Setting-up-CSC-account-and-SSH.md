@@ -5,7 +5,7 @@
    - If you are from an institution outside Finland: Please register here (**mandatory: use the e-mail address provided by your organisation**): https://my.csc.fi/csc-customer-registration (in the "Additional Information" page choose "Other reason" and write "Portable GPU Programming")
 2. Activate multi-factor authentication as described here: https://docs.csc.fi/accounts/mfa/
 3. Join the training compute projects for both Roihu and LUMI (separate projects) by following the links received via email
-   - You will receive this email by Tuesday, August 4.
+   - You will receive this email on Monday, August 3.
 4. Wait until you receive an email that you have been added to the projects
 5. Read and accept the terms of service for both Roihu and LUMI in their corresponding projects at MyCSC as described here: https://docs.csc.fi/accounts/how-to-add-service-access-for-project/
 
