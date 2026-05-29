@@ -1,18 +1,13 @@
-# Portable GPU Programming 2025
+# Portable GPU Programming 2026
 
-Training in [the CSC training calendar](https://csc.fi/en/training-calendar/portable-gpu-programming/).
+This training in the [CSC training calendar](https://csc.fi/en/training-calendar/portable-gpu-programming-2/). This training is organized in collaboration with the [Jyväskylä Summer School](https://www.jyu.fi/en/study-with-us/summer-and-winter-schools/jyvaskyla-summer-school) and listed as the course _COM2: Portable GPU Programming_ in the school program.
 
 ## Course credits
 
-- All participants attending at least 75% of the training will receive a training certificate
+- All participants registered through the Jyväskylä Summer School and attending at least 80% of the course will receive 1 ECTS credit granted by the Jyväskylä Summer School
   - Please mark your attendance to the attendance sheet every day in the morning and in the afternoon
-- 1 credit (ECTS) is recommended for the participation in the training. In addition to attending at least 75% of the training, please do the following:
-  - Students at **University of Helsinki**: enroll via Sisu to the course [MATR-202326-01 Portable GPU Programming](https://sisu.helsinki.fi/student/courseunit/otm-a77251e5-c0d4-417b-b6cb-66bfa5ce89c0/brochure)
-  - Students at **Aalto University**: enroll via Sisu to the course [SCI-L1010 Scientific Computing Skills](https://sisu.aalto.fi/student/courseunit/otm-203f6253-04ee-4c7b-b4ec-b30465055680), see further information [here](https://mycourses.aalto.fi/course/section.php?id=275224)
-  - Students at **other universities**: take your training certificate to your university and request credits (credits not guaranteed, depends on the policies of the university)
 
 # Practicalities
 
 - We will aim to have breaks every 45 minutes 
 - Lunch break is every day 12:00 to 13:00
-   - Dining place somewhere in the building
