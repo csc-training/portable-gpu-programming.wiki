@@ -2,7 +2,7 @@
 
 1. If you do not have a CSC account already, please create an account following the instructions here: https://docs.csc.fi/accounts/how-to-create-new-user-account/
    - If you are from an institution in Finland: Please create the account with Haka or Virtu.
-   - If you are from an institution outside Finland: Please register here (**mandatory: use the e-mail address provided by your organisation**): https://my.csc.fi/csc-customer-registration (in the "Additional Information" page choose "Other reason" and write "Portable GPU Programming")
+   - If you are from an institution outside Finland: Please register here (**mandatory: use the e-mail address provided by your organisation**): https://my.csc.fi/csc-customer-registration (in the "Additional Information" page choose "Other reason" and write "CSC Training")
 2. Activate multi-factor authentication as described here: https://docs.csc.fi/accounts/mfa/
 3. Join the training compute projects for both Roihu and LUMI (separate projects) by following the links received via email
    - You will receive this email on Monday, August 3.
