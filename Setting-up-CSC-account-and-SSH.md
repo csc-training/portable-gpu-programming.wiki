@@ -1,13 +1,16 @@
 # Setting up CSC account
 
-1. If you do not have a CSC account already, please create an account following the instructions here: https://docs.csc.fi/accounts/how-to-create-new-user-account/
-   - If you are from an institution in Finland: Please create the account with Haka or Virtu.
-   - If you are from an institution outside Finland: Please register here (**mandatory: use the e-mail address provided by your organisation**): https://my.csc.fi/csc-customer-registration (in the "Additional Information" page choose "Other reason" and write "CSC Training")
+1. If you do not have a CSC account already, please create the account
+   - If you are from an institution in Finland: Please create the account with Haka or Virtu following the instructions here: https://docs.csc.fi/accounts/how-to-create-new-user-account/
+   - If you are from an institution outside Finland: Please register here: https://my.csc.fi/csc-customer-registration (**mandatory: use the e-mail address provided by your organisation**; in the "Additional Information" page choose "Other reason" and write "CSC Training")
 2. Activate multi-factor authentication as described here: https://docs.csc.fi/accounts/mfa/
-3. Join the training compute projects for both Roihu and LUMI (separate projects) by following the links received via email
-   - You will receive this email on Monday, August 3.
-4. Wait until you receive an email that you have been added to the projects
-5. Read and accept the terms of service for both Roihu and LUMI in their corresponding projects at MyCSC as described here: https://docs.csc.fi/accounts/how-to-add-service-access-for-project/
+3. Check the sufficient identity assurance level of your account in the profile page: https://my.csc.fi/profile/
+   - If your assurance level is low, raise it by following the instructions here: https://docs.csc.fi/accounts/strong-identification/
+   - Note: Roihu can be accessed only if your identity assurance level is medium or higher
+4. Join the training compute projects for both Roihu and LUMI (separate projects) by following the links received via email
+   - You will receive this email on Monday, August 3. Please complete the steps before earlier.
+5. Wait until you receive an email that you have been added to the projects
+6. Read and accept the terms of service for both Roihu and LUMI in their corresponding projects at MyCSC as described here: https://docs.csc.fi/accounts/how-to-add-service-access-for-project/
 
 # Setting up SSH
 
