@@ -1,6 +1,6 @@
 # Setting up CSC account
 
-1. If you do not have a CSC account already, please create the account
+1. Create a CSC account if you do not have one already
    - If you are from an institution in Finland: Please create the account with Haka or Virtu following the instructions here: https://docs.csc.fi/accounts/how-to-create-new-user-account/
    - If you are from an institution outside Finland: Please register here: https://my.csc.fi/csc-customer-registration (**mandatory: use the e-mail address provided by your organisation**; in the "Additional Information" page choose "Other reason" and write "CSC Training")
 2. Activate multi-factor authentication as described here: https://docs.csc.fi/accounts/mfa/
