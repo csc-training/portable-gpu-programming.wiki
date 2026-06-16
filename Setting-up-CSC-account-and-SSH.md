@@ -1,4 +1,4 @@
-# Setting up CSC account
+# Setting up a CSC account
 
 1. Create a CSC account if you do not have one already
    - If you are from an institution in Finland: Please create the account with Haka or Virtu following the instructions here: https://docs.csc.fi/accounts/how-to-create-new-user-account/
@@ -8,7 +8,7 @@
 2. Activate multi-factor authentication as described here: https://docs.csc.fi/accounts/mfa/
 3. Check the sufficient identity assurance level of your account in the profile page: https://my.csc.fi/profile/
    - If your assurance level is low, raise it by following the instructions here: https://docs.csc.fi/accounts/strong-identification/
-   - Note: Roihu can be accessed only if your identity assurance level is medium or higher
+   - Note: Roihu can be accessed only if your identity assurance level is medium or high
 4. Join the training compute projects for both Roihu and LUMI (separate projects) by following the links received via email
    - You will receive this email on Monday, August 3. Please complete the steps before earlier.
 5. Wait until you receive an email that you have been added to the projects
