@@ -20,10 +20,10 @@
    - Follow the instructions matching the operating system of your laptop
 2. Once you have copied the public key to MyCSC, wait a few hours for the key to activate on Roihu and LUMI
 3. Test the SSH connection as described here: https://docs.csc.fi/computing/connecting/
-   1. For Roihu: `ssh <username>@roihu.csc.fi`. If you get the following output, then you are all set! Type `exit` to end the SSH session.
-      ```raw
-      ....
-      ```
+   1. For Roihu, obtain the SSH certificate as described and test `ssh <username>@roihu-gpu.csc.fi`. If you get the following output, then you are all set! Type `exit` to end the SSH session.
+
+      <img width="713" height="284" alt="image" src="https://github.com/user-attachments/assets/afff7a7f-dbd0-48ae-8de5-8de402bf7147" />
+
    2. For LUMI: `ssh <username>@lumi.csc.fi`. If you get the following output, then you are all set! Type `exit` to end the SSH session.
       ```raw
        *  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  *   *      *  
