@@ -6,6 +6,11 @@ This training in the [CSC training calendar](https://csc.fi/en/training-calendar
 
 - Schedule and all the material are in the course GitHub: https://github.com/csc-training/portable-gpu-programming
 
+## Venue
+
+- The training is organized at the University of Jyväskylä. Room: TBA
+- For practical information, please visit the [Jyväskylä Summer School website](https://www.jyu.fi/en/study-with-us/summer-and-winter-schools/jyvaskyla-summer-school). Please note that the organized social programme is available only to participants who have registered for this training through the Jyväskylä Summer School.
+
 ## Course credits
 
 - All participants registered through the Jyväskylä Summer School and attending at least 80% of the course will receive 1 ECTS credit granted by the Jyväskylä Summer School
