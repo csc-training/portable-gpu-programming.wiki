@@ -10,7 +10,6 @@
    - If your assurance level is low, raise it by following the instructions here: https://docs.csc.fi/accounts/strong-identification/
    - Note: Roihu can be accessed only if your identity assurance level is medium or high
 4. Request membership in the compute projects for both Roihu and LUMI (separate projects) by following the links received via email
-   - **You will be granted access to the compute projects starting on Tuesday, August 4. Once your access has been activated, you will be able to proceed with the next steps.**
 5. Wait until you receive an email that you have been added to the projects
 6. Read and accept the terms of service for both Roihu and LUMI in their corresponding projects at MyCSC as described here: https://docs.csc.fi/accounts/how-to-add-service-access-for-project/
 
