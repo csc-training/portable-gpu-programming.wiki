@@ -9,7 +9,7 @@ This training in the [CSC training calendar](https://csc.fi/en/training-calendar
 ## Venue
 
 - The training is organized at the University of Jyväskylä. Room: [Ag C233.1](https://navi.jyu.fi/space/m118923) in [Agora building](https://www.jyu.fi/en/collaboration/facilities-and-services/agora) located at Mattilanniemi 2, 40100 Jyväskylä. 
-- For practical information, please visit the [Jyväskylä Summer School website](https://www.jyu.fi/en/study-with-us/summer-and-winter-schools/jyvaskyla-summer-school). Please note that the organized social programme is available only to participants who have registered for this training through the Jyväskylä Summer School.
+- For practical information, please visit the [Jyväskylä Summer School website](https://www.jyu.fi/en/study-with-us/summer-and-winter-schools/jyvaskyla-summer-school).
 
 ## Course credits
 
